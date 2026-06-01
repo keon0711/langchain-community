@@ -245,6 +245,9 @@ if TYPE_CHECKING:
         RedditSearchRun,
         RedditSearchSchema,
     )
+    from langchain_community.tools.rustchain.tool import (
+        RustChainTool,
+    )
     from langchain_community.tools.requests.tool import (
         BaseRequestsTool,
         RequestsDeleteTool,
@@ -450,6 +453,7 @@ __all__ = [
     "ReadFileTool",
     "RedditSearchRun",
     "RedditSearchSchema",
+    "RustChainTool",
     "RequestsDeleteTool",
     "RequestsGetTool",
     "RequestsPatchTool",
@@ -602,6 +606,7 @@ _module_lookup = {
     "ReadFileTool": "langchain_community.tools.file_management",
     "RedditSearchRun": "langchain_community.tools.reddit_search.tool",
     "RedditSearchSchema": "langchain_community.tools.reddit_search.tool",
+    "RustChainTool": "langchain_community.tools.rustchain.tool",
     "RequestsDeleteTool": "langchain_community.tools.requests.tool",
     "RequestsGetTool": "langchain_community.tools.requests.tool",
     "RequestsPatchTool": "langchain_community.tools.requests.tool",

@@ -99,6 +99,7 @@ EXPECTED_ALL = [
     "PolygonTickerNews",
     "RedditSearchRun",
     "RedditSearchSchema",
+    "RustChainTool",
     "QueryCheckerTool",
     "QueryPowerBITool",
     "QuerySQLCheckerTool",
